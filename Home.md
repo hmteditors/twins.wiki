@@ -1,4 +1,3 @@
-Welcome to the twins wiki!
 53v-54r doesn’t exist.
 
 60v-61bisr is another 59v-60bisr (identical images) 
