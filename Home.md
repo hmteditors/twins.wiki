@@ -8,7 +8,7 @@ Page 81 is there twice, with no page 82 - straight to 83
 
 There is no 87v-88r.
 
-96v-97r is out of order (just look at it, I can't explain).
+96v-97r is out of order (please just look at it, I can't explain).
 
 No 120v-121r.
 
