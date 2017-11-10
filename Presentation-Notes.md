@@ -8,7 +8,7 @@ Keeping with the theme of storytelling in the ancient world, these nearly identi
 
 -My name is Luke Giuntoli and I’m from San Francisco, CA. I began studying Latin my freshman year of high school and started Greek just a few months ago. I had the honor of helping my teacher found my school’s very first JCL chapter and helped to expand our Latin program. In fact, the reason I even heard about Holy Cross was because of the Classics program. MID has been great for me because I love being able to look at a text and know it was written thousands of years ago. Also, as a lover of mythology, there’s nothing cooler than getting to work with the Iliad. 
 
--My name is Maia Lee-Chin and I’m from Weston, CT
+-My name is Maia Lee-Chin and I’m from Weston, CT. When I started high school in Connecticut, I planned to continue studying Spanish, since I was already fluent; however, the registrar's office had a different idea. I was placed in Latin 1 with absolutely no desire to be there. 
 
 -My name is Sophia Sarro, and I’m from Easton, MA. I never studied Latin or Ancient Greek in high school, meaning I actually came into MID with less Classics experience than most of you have now. I really liked history, though, and the idea of being able to read primary sources without relying on translations sounded really cool to me. That’s why it’s been great to work with actual historical texts in MID, because we know we’re working with the scribe’s actual words and thoughts, not the words and thoughts of someone who read, interpreted, and translated it years later. 
 
