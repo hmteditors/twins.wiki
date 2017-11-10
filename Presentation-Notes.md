@@ -6,7 +6,7 @@ Keeping with the theme of storytelling in the ancient world, these nearly identi
 
 \\Name List 
 
--My name is Luke Giuntoli and I’m from San Francisco, CA 
+-My name is Luke Giuntoli and I’m from San Francisco, CA. I began studying Latin my freshman year of high school and started Greek just a few months ago. I had the honor of helping my teacher found my school’s very first JCL chapter and helped to expand our Latin program. In fact, the reason I even heard about Holy Cross was because of the Classics program. MID has been great for me because I love being able to look at a text and know it was written thousands of years ago. Also, as a lover of mythology, there’s nothing cooler than getting to work with the Iliad. 
 
 -My name is Maia Lee-Chin and I’m from Weston, CT
 
