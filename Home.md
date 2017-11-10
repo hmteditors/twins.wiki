@@ -1,7 +1,9 @@
 53v-54r doesn’t exist.
 
-60v-61bisr is another 59v-60bisr (identical images) 
-There is then another page 61, which is the real 61
+59v-60bisr --> 59v has lines 444-467 and 60bisr lines 516-539 of book 4 (468-515 are missing)
+60v-61bisr --> 60v has lines 516-539 and 61bisr lines 516-539 (the same image as as 60bisr)
+The last five lines of book 4, 540-544, are missing
+The beginning of book 5 is difficult to find
 
 Page 81 is there twice, with no page 82 - straight to 83
 
