@@ -1,5 +1,6 @@
 Luke:
 Our team’s project is called the Twins, and is part of the larger Homer Multitext project which aims to digitize Homeric manuscripts. 
+
 Maia:
 The Twins project takes its name from two very similar manuscripts of the Iliad written in Greek from Constantinople in the 11th century. Although both were written in Byzantium, one ended up in Venice, Italy while the other ended up in Escorial, Spain.These two manuscripts are known as the Venetus B and the Upsilon 1.A, and our job is to look at their similarities and differences. 
 
