@@ -6,6 +6,7 @@
 - The beginning of book 5 is difficult to find
 - 60v-61r --> 60v has lines lines 492-515 of book 4 and 61r?
 - 61v-62r skips book 5 line 42 (top of left page)
+
 Page 81 is there twice, with no page 82 - straight to 83
 
 There is no 87v-88r.
