@@ -1,17 +1,17 @@
 Luke:
-Our team’s project is called the Twins and is part of the larger Homer Multitext project which aims to digitize Homeric manuscripts. The Twins project takes its name from two very similar manuscripts of the _Iliad_ written in Greek from Constantinople in the 11th century. The lines of the _Iliad_ align almost perfectly from one text to the next, suggesting they were both modeled after a common source.
+Our team’s project is called the Twins Project. It is part of the larger Homer Multitext project, in which we digitize Homeric manuscripts [add why?]. The Twins Project takes its name from two very similar manuscripts of the _Iliad_ written in 11th century Constantinople. The lines of the _Iliad_ align almost perfectly from one text to the next, leading us to believe they were both modeled after a common source.
 
 Maia:
-Although both manuscripts were written in Byzantium, one ended up in Venice, Italy while the other ended up in Escorial, Spain.These two manuscripts are known as the Venetus B and the Upsilon 1.A, and our job is to look at their similarities and differences. For instance, on page [insert number here], the author of [insert book here] omitted some lines of the story. On the other hand, the author of [insert book here] included those lines, but specially marked them so the reader knew they were optional.
+Although both manuscripts were written in Byzantium, one ended up in Venice, Italy while the other ended up in Escorial, Spain.These two manuscripts are known as the Venetus B and the Upsilon 1.A respectively, and our job is to look at their similarities and differences. For instance, on page [insert number here], the scribe of [insert book here] omitted some lines of the story. On the other hand, the scribe of [insert book here] included those lines, but specially marked them so the readers would know they were optional.
 
 Dane:
 In keeping with the theme of storytelling in the ancient world, these nearly identical manuscripts each have two separate stories to tell. The first is the story of the _Iliad_, which is supplemented by the scholia. These ancient precursors to footnotes wrap all the way around the bifolios, from the top corner of the left, "verso" page to the top corner of the right, "recto" page, and are marked with the Ancient Greek numerical system. They add commentary and various interpretations of the text. 
 
 Genevieve:
-The second is the story of the manuscript itself. Hi-def digital images have allowed us to study subtle visual details in the manuscripts, even if we don't have the physical texts in our possession. We analyze the difference in time period between the original Greek script and the Arabic numerals in the margins. We come across smudges and stains from centuries ago. 
+The second is the story of the manuscript itself. Hi-def digital images have allowed us to study subtle visual details in the manuscripts, even if we don't have the physical texts in our possession. We have virtually unlimited access to all of the pages, unlike scholars before us who had to fly to Europe and book special appointments with the archives in order to see them, so we can spend more time looking at intricacies that experts might have glossed over.
 
 Sophia:
-And every so often, we’ll find a page with a repeated page number, followed by the letters B-I-S, marking where the scribe made a relatable mistake and skipped a page while numbering. All of these give us glimpses into the ancient world and add a human touch to what can seem at times like a very dry and academic story.
+We analyze the difference in time period between the original Greek script and the Arabic numerals in the margins. We come across smudges and stains from centuries ago. And every so often, we’ll find a page with a repeated page number, followed by the letters B-I-S, marking where the scribe made a relatable mistake and skipped a page while numbering. All of these give us glimpses into the ancient world and add a human touch to what can seem at times like a very dry and academic story.
 
 
 
