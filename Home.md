@@ -38,6 +38,10 @@ Single-page images for the following page are available from [shot.holycross.edu
 -  60v
 -  60bisr
 -  60bisv
+-  81v
+-  81bisr
+-  81bisv
+-  82r
 -  87v
 -  88r 
 -  120v
