@@ -34,6 +34,7 @@ Single-page images for the following page are available from [shot.holycross.edu
 -  60r
 -  60v
 -  60bisr
+-  60bisv
 -  87v
 -  88r 
 
