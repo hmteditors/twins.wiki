@@ -17,7 +17,10 @@ No 120v-121r.
 
 ## Correct pairing of `bis` pages
 
-- 59v-60bisr --> 59v has lines 444-467 and 60bisr lines 516-539 of book 4 (468-515 are missing)
+- 59v-60bisr --> 59v has lines 444-467 and 60bisr lines 516-539 of book 4 (468-515 are missing).  
+    -   **59v should be paired with 60r**.  
+    -   **60v should be paired with 60bisr**
+    -   **60bisv should be paired with 61r**
 - 60v-61bisr --> 60v has lines 516-539 and 61bisr lines 516-539 (the same image as as 60bisr)
 
 
