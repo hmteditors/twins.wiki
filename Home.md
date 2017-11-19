@@ -24,6 +24,8 @@ No 120v-121r.
     -   **60v should be paired with 60bisr**
     -   **60bisv should be paired with 61r**
     -  **There IS NO 61bis!**
+    -  **81v should be paired with 81bisr**
+    -  **81bisv should be paired with 82r**
 
 ## Single page images
 
