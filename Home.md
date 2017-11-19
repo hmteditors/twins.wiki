@@ -31,7 +31,9 @@ Single-page images for the following page are available from [shot.holycross.edu
 -  53v
 -  54r
 -  59v
--  60
+-  60r
+-  60v
+-  60bisr
 -  87v
 -  88r 
 
