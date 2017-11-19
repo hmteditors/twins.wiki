@@ -12,14 +12,17 @@
 
 Page 81 is there twice, with no page 82 - straight to 83
 
-There is no 87v-88r.
 
 No 120v-121r.
 
 
 ## Single page images
 
-The following images are available from shot.holycross.edu:
+Single-page images for the following page are available from [shot.holycross.edu](http://shot.holycross.edu/twins-imgs):
+
+
+-  87v
+-  88r 
 
 
 ## Needs explanation
