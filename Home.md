@@ -38,6 +38,8 @@ Single-page images for the following page are available from [shot.holycross.edu
 -  60bisv
 -  87v
 -  88r 
+-  120v
+-  121r
 
 
 ## Needs explanation
