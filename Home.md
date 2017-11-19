@@ -1,3 +1,6 @@
+
+## Indexing bifolio images of Escorial, Upsilon 1.1
+
 53v-54r doesn’t exist. --> lines 156-203 of book 4 missing
 
 - 59v-60bisr --> 59v has lines 444-467 and 60bisr lines 516-539 of book 4 (468-515 are missing)
@@ -11,7 +14,16 @@ Page 81 is there twice, with no page 82 - straight to 83
 
 There is no 87v-88r.
 
+No 120v-121r.
+
+
+## Single page images
+
+The following images are available from shot.holycross.edu:
+
+
+## Needs explanation
+
 96v-97r is out of order (please just look at it, I can't explain).
 
-No 120v-121r.
 
