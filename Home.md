@@ -21,6 +21,7 @@ No 120v-121r.
 Single-page images for the following page are available from [shot.holycross.edu](http://shot.holycross.edu/twins-imgs):
 
 -  53v
+-  54r
 -  87v
 -  88r 
 
