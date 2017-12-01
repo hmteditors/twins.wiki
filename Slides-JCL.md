@@ -9,7 +9,7 @@ The Twins
 ---
 Scholia 
 
-![Scholia](www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.2017a:E3_48v_49r@0.09471,0.1291,0.4339,0.2367)
+![Scholia](www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/2017a/E3_48v_49r.tif&RGN=0.09471,0.1291,0.4339,0.2367&wID=5000&CVT=JPEG)
 
 
 
