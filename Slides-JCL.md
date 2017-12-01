@@ -5,9 +5,9 @@ The Twins
 * Part of the Homer Multitext Project
 * 11th century Constantinople 
 * Venetus B in Venice, Italy
-
+![](www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbimg/2017a/VB008RN_0452.tif&RGN=0.05582,0.1083,0.7548,0.6425&wID=5000&CVT=JPEG)
 * Upsilon 1A in Escorial, Spain
-![](www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/2017a/E3_2v_3r.tif&RGN=0.4683,0.2464,0.2389,0.4429&wID=5000&CVT=JPEG)
+![](www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/2017a/E3_25v_26r.tif&RGN=0.5105,0.1842,0.3370,0.6308&wID=5000&CVT=JPEG)
 ---
 Scholia 
 
