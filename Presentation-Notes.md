@@ -39,7 +39,7 @@ Dane:
 Another important part of getting everything in order is identifying where every book of the _Iliad_ begins and ends. Each book begins with phrase summarizing the plot. These short lines are really interesting to find, as each scribe in each of our manuscripts writes a different variation. 
 
 Genevieve:
-Once everything is in its proper order, the next step is to read through the text and see what we can find. We already have a running list of abnormalities, and it's only getting longer as we finish up the ordering and actually get to dive into the text. For instance, [anyone have a favorite weird page they'd like to share?]
+Once everything is in its proper order, the next step is to read through the text and see what we can find. We already have a running list of abnormalities, and it's only getting longer as we finish up the ordering and actually get to dive into the text. 
 
 
 Sophia:
