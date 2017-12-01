@@ -21,7 +21,7 @@ Maia:
 We use an app called Atom to arrange the bifolios, and archive our progress on a website called GitHub. [Note: I don't know the proper terminology for any of this. Can someone please fix this sentence?] A lot of people view the Classics as being completely separate from the field of technology, since we work primarily with the ideas and entities of the past. In reality, modern technology has been a big help to us in terms of organising and sharing our research.  
 
 Dane:
-Another important part of getting everything in order is identifying where every book of the _Iliad_ begins and ends. Each book begins with a couplet telling which book it is and describing the plot. These short poems have been really interesting to find, as each scribe writes a different variation. The poems in our manuscripts can't be found anywhere other than the Upsilon 1.A and Venetus B. [Just checking, can someone confirm this?] 
+Another important part of getting everything in order is identifying where every book of the _Iliad_ begins and ends. Each book begins with phrase summarizing the plot. These short lines are really interesting to find, as each scribe in each of our manuscripts writes a different variation. 
 
 Genevieve:
 Once everything is in its proper order, the next step is to read through the text and see what we can find. We already have a running list of abnormalities, and it's only getting longer as we finish up the ordering and actually get to dive into the text. For instance, [anyone have a favorite weird page they'd like to share?]
