@@ -33,7 +33,7 @@ We consider the difference in time period between the original Greek script and 
 Luke: Before we can start analysing the _Iliad_, we have to compile it first. Photographs of single pages are stitched together into bifolios, so that we can read the scholia as they wrap around the text. Then, we arrange these bifolios into their numerical order.
 
 Maia:
-We use an app called Atom to arrange the bifolios, and archive our progress on a website called GitHub. [Note: I don't know the proper terminology for any of this. Can someone please fix this sentence?] A lot of people view the Classics as being completely separate from the field of technology, since we work primarily with the ideas and entities of the past. In reality, modern technology has been a big help to us in terms of organising and sharing our research.  
+We use an app called Atom to arrange the bifolios, and archive our progress on a website called GitHub.  A lot of people view the Classics as being completely separate from the field of technology, since we work primarily with the ideas and entities of the past. In reality, modern technology has been a big help to us in terms of organising and sharing our research.  
 
 Dane:
 Another important part of getting everything in order is identifying where every book of the _Iliad_ begins and ends. Each book begins with phrase summarizing the plot. These short lines are really interesting to find, as each scribe in each of our manuscripts writes a different variation. 
