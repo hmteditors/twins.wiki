@@ -1,3 +1,18 @@
+\\Name List 
+
+-My name is Luke Giuntoli and I’m from San Francisco, CA. I began studying Latin my freshman year of high school and started Greek just a few months ago. I had the honor of helping my teacher found my school’s very first JCL chapter and helped to expand our Latin program. In fact, the reason I even heard about Holy Cross was because of the Classics program. MID has been great for me because I love being able to look at a text and know it was written thousands of years ago. Also, as a lover of mythology, there’s nothing cooler than getting to work with the Iliad. 
+
+-My name is Maia Lee-Chin and I’m from Weston, CT. When I started high school in Connecticut, I planned to continue studying Spanish, since I was already fluent; however, the registrar's office had a different idea. I was placed in Latin 1 with absolutely no desire to be there. Eventually, I developed a passion for the language, and have been unable to stop. I was involved in JCL throughout high school and was appointed the dictator for life during my junior year because that year I had become the team captain of the #1 Certamen team in Connecticut! 
+
+-My name is Dane Scott and I’m from San Diego, CA. I began Latin in High School, and I immediately fell in love with the language. I began Greek a few months ago, along with my friends here. The beauty of the Latin and Greek languages, both in their sounds and grammatical intricacies, are what drew me to Classics and the MID club. It's so enticing to see not only the epics in an actual manuscript, but also the scholia surrounding the text, providing insights into early scholarly thoughts on the text.    
+
+-My name is Genevieve Galarneau and I’m from Boston. In high school, I took Latin and participated in the Holy Cross Classics Day, competing in certamen, the chariot race, and the costume contest. Although not originally planning on majoring in classics, two of my friends brought me back in and I joined this club. My previous knowledge of the modern Greek language has helped me in looking at the Iliad manuscripts and made it even more interesting. 
+
+-My name is Sophia Sarro, and I’m from Easton, MA. I never studied Latin or Ancient Greek in high school, meaning I actually came into MID with less Classics experience than most of you have now. I really liked history, though, and the idea of being able to read primary sources without relying on translations sounded really cool to me. That’s why it’s been great to work with actual historical texts in MID, because we know we’re working with the scribe’s actual words and thoughts, not the words and thoughts of someone who read, interpreted, and translated it years later. 
+
+
+\\Speech
+
 Luke:
 Our team works on the Twins Project. It's part of the larger Homer Multitext project, in which we digitize Homeric manuscripts so that all versions of the texts can be accessed from the same database. The Twins Project takes its name from two very similar manuscripts of the _Iliad_ written in 11th century Constantinople. The lines of the _Iliad_ align almost perfectly from one text to the next, leading us to believe they were both modeled after a common source.
 
@@ -30,14 +45,3 @@ Once everything is in its proper order, the next step is to read through the tex
 Sophia:
 Working with 11th century manuscripts sounds really professional, and even a bit intimidating at first. As you can see, though, it's very manageable when you break it up into smaller tasks. And who knows? As early as next year, some of you might be doing the exact same thing.
 
-\\Name List 
-
--My name is Luke Giuntoli and I’m from San Francisco, CA. I began studying Latin my freshman year of high school and started Greek just a few months ago. I had the honor of helping my teacher found my school’s very first JCL chapter and helped to expand our Latin program. In fact, the reason I even heard about Holy Cross was because of the Classics program. MID has been great for me because I love being able to look at a text and know it was written thousands of years ago. Also, as a lover of mythology, there’s nothing cooler than getting to work with the Iliad. 
-
--My name is Maia Lee-Chin and I’m from Weston, CT. When I started high school in Connecticut, I planned to continue studying Spanish, since I was already fluent; however, the registrar's office had a different idea. I was placed in Latin 1 with absolutely no desire to be there. Eventually, I developed a passion for the language, and have been unable to stop. I was involved in JCL throughout high school and was appointed the dictator for life during my junior year because that year I had become the team captain of the #1 Certamen team in Connecticut! 
-
--My name is Dane Scott and I’m from San Diego, CA. I began Latin in High School, and I immediately fell in love with the language. I began Greek a few months ago, along with my friends here. The beauty of the Latin and Greek languages, both in their sounds and grammatical intricacies, are what drew me to Classics and the MID club. It's so enticing to see not only the epics in an actual manuscript, but also the scholia surrounding the text, providing insights into early scholarly thoughts on the text.    
-
--My name is Genevieve Galarneau and I’m from Boston. In high school, I took Latin and participated in the Holy Cross Classics Day, competing in certamen, the chariot race, and the costume contest. Although not originally planning on majoring in classics, two of my friends brought me back in and I joined this club. My previous knowledge of the modern Greek language has helped me in looking at the Iliad manuscripts and made it even more interesting. 
-
--My name is Sophia Sarro, and I’m from Easton, MA. I never studied Latin or Ancient Greek in high school, meaning I actually came into MID with less Classics experience than most of you have now. I really liked history, though, and the idea of being able to read primary sources without relying on translations sounded really cool to me. That’s why it’s been great to work with actual historical texts in MID, because we know we’re working with the scribe’s actual words and thoughts, not the words and thoughts of someone who read, interpreted, and translated it years later. 
