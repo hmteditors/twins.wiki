@@ -6,10 +6,10 @@ The Twins
 * 11th century Constantinople 
 * Venetus B in Venice, Italy
 * Upsilon 1A in Escorial, Spain
-
 ---
-
 Scholia 
+
+
 
 
 
