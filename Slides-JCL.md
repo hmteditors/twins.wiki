@@ -22,7 +22,7 @@ BIS
 How To
 * Stitched into Bifolios
 * ATOM and GitHub
-
+![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/2017a/E3_17v_18r.tif&RGN=0.04499,0.1674,0.7421,0.7607&wID=5000&CVT=JPEG)
 ---
 Next Steps
 * Analyzing the actual poem 
