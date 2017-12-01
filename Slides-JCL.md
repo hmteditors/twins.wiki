@@ -9,8 +9,7 @@ The Twins
 ---
 Scholia 
 
-
-
+![Scholia](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.2017a:E3_48v_49r@0.09471,0.1291,0.4339,0.2367)
 
 
 
