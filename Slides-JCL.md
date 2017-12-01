@@ -13,7 +13,7 @@ The Twins
 ---
 Scholia 
 * The Ancient Greek Numerical System
-[image of Greek numerical system]
+![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/2017a/E3_26v_27r.tif&RGN=0.07132,0.1756,0.3623,0.3211&wID=5000&CVT=JPEG)
 ---
 BIS
 * Repeated page numbers corrected
