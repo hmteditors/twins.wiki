@@ -17,7 +17,7 @@ Scholia
 ---
 BIS
 * Repeated page numbers corrected
-![image of BIS](n:cite2:hmt:e3bifolio.2017a:E3_60v_61bisr@0.5192,0.1093,0.3886,0.7409)
+![Picture of BIS](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/2017a/E3_60v_61bisr.tif&RGN=0.5192,0.1093,0.3886,0.7409&wID=5000&CVT=JPEG)
 ---
 How To
 * Stitched into Bifolios
