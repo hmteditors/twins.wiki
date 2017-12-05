@@ -8,16 +8,26 @@
 - Maia Lee-Chin
 - Dane Scott
 - Genevieve Galarneau
-- Sophia Sarro 
+- Sophia Sarro
 
---
+---
 
-The Twins
+## The Homer Multitext project
 
--   Part of the Homer Multitext project
--   11th century, Constantinople
--   Venetus B:  Venice, Italy
--   Upsilon 1.1, Escorial Monastery, Spain
+-  *Iliad* originates in oral performance
+-  *never* **one** *Iliad*
+-  understand the range of *Iliad*s and how they were transmitted
+-  multigenerational
+
+
+---
+
+## "The Twins"
+
+
+-   11th century, Constantinople:
+    1.   Venetus B:  Venice, Italy
+    2.   Upsilon 1.1: Escorial Monastery, Spain
 
 
 ---
@@ -31,42 +41,60 @@ The Twins
 
 
 
-Scholia
+## SIDE BY SIDE OF MISSING/MARKED LINES
+
+---
+
+
+## Scholia
 
 
 ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/2017a/E3_26v_27r.tif&RGN=0.07132,0.1756,0.3623,0.3211&wID=5000&CVT=JPEG)
-- The Ancient Greek Numerical System
-![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/2017a/E3_60v_61bisr.tif&RGN=0.1601,0.1415,0.01617,0.07081&wID=5000&CVT=JPEG)
 
 
 ---
 
 
-BIS
+## Greek numerical notation
 
-- Repeated page numbers corrected
-![Picture of BIS](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/2017a/E3_60v_61bisr.tif&RGN=0.5192,0.1093,0.3886,0.7409&wID=5000&CVT=JPEG)
+![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/2017a/E3_60v_61bisr.tif&RGN=0.1601,0.1415,0.01617,0.07081&wID=300&CVT=JPEG)
+
+
+---
+
+## VENICE PHOTOGRAPHY
+
+---
+
+## Numbering pages in the library
+
+
+Repeated page numbers corrected:  `bis`
+
+
+[![Picture of BIS](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/2017a/E3_60v_61bisr.tif&RGN=0.5192,0.1093,0.3886,0.7409&wID=600&CVT=JPEG)](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/2017a/E3_60v_61bisr.tif&RGN=0.5192,0.1093,0.3886,0.7409&wID=600&CVT=JPEG)
 
 
 ---
 
 
-How To
+## How To
 
 
 - Stitched into Bifolios
 - ATOM and GitHub
 
 
-![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/2017a/E3_17v_18r.tif&RGN=0.04499,0.1674,0.7421,0.7607&wID=5000&CVT=JPEG)
+[![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/2017a/E3_17v_18r.tif&RGN=0.04499,0.1674,0.7421,0.7607&wID=5000&CVT=JPEG)](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.2017a:E3_17v_18r@0.4323,0.4622,0.1778,0.03146&urn=urn:cite2:hmt:e3bifolio.2017a:E3_17v_18r@0.4443,0.1642,0.2219,0.03118)
+
+
 
 
 ---
 
 
-Next Steps
-- Analyzing the actual poem
-- Indexing vocabulary
+## Next Steps
 
+- Editing and analyzing the  poem
 
 ---
