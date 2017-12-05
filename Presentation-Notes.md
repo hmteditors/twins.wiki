@@ -22,6 +22,8 @@ Although both manuscripts were written in Byzantium, one ended up in Venice, Ita
 Dane:
 In keeping with the theme of storytelling in the ancient world, these nearly identical manuscripts each have two separate stories to tell. The first is the story of the _Iliad_, which is supplemented by the scholia. These precursors to footnotes wrap around the bifolios, from the top corner of the left, "verso" page to the top corner of the right, "recto" page, and are marked with the Ancient Greek numerical system. They're the scribes' commentaries and interpretations of the text. 
 
+-scribes reference other Iliads
+
 Genevieve:
 The second is the story of the manuscript itself. Hi-def digital images have allowed us to study subtle visual details in the manuscripts, even if we don't have the physical texts in our possession. We have virtually unlimited access to all of the pages, unlike scholars before us who had to fly to Europe and book special appointments with the archives in order to see them, so we can spend more time looking at visual intricacies which experts might have glossed over.
 
