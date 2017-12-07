@@ -41,7 +41,14 @@
 
 
 
-## SIDE BY SIDE OF MISSING/MARKED LINES
+
+| 101 recto of Venice MS                                                                                                                     | 97 recto of Escorial MS Two                                                                                                                      |
+|:-------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------|
+| [![](imgs/VB101RN_0545.jpg)](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:vbimg.2017a:VB101RN_0545@0.04864,0.5649,0.5186,0.09336) | [![](imgs/upsilon1-1-97r.jpg)](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.2017a:E3_96bisv_97r@0.5305,0.6221,0.01667,0.1007) |
+
+
+
+
 
 ---
 
@@ -62,9 +69,20 @@
 
 ---
 
-## VENICE PHOTOGRAPHY
+## Library of St. Mark
+
+![](imgs/Biblioteca.jpg)
+
 
 ---
+
+
+##  The cradle
+
+![](imgs/cradle-small.png)
+
+---
+
 
 ## Numbering pages in the library
 
