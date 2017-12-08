@@ -54,3 +54,6 @@ Single-page images for the following page are available from [shot.holycross.edu
 
 We need a single image for 61r.
 
+## Missing Folios
+
+- Everything after 153r
