@@ -52,4 +52,5 @@ Single-page images for the following page are available from [shot.holycross.edu
 
 96v-97r is out of order (please just look at it, I can't explain).
 
+We need a single image for 61r.
 
