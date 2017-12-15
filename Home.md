@@ -57,3 +57,5 @@ We need a single image for 61r.
 ## Missing Folios
 
 - Everything after 153r
+---
+Venetus B has two images listed as 20v, the first one is a duplicate of 19v
