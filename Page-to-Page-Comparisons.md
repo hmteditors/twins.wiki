@@ -9,3 +9,7 @@
 * text has the same lines: 2.12-31
 * scholia: same scholia appear but slightly different placement on page
 * exceptions: VB has extra scholia(?) on top of page, above first scholium has "παρελολυ"(?), extra scholia on left side of page, extra scholia at bottom of page [the extra scholia do not interfere with regular scholia numbering].UA has "παρειχ" above first scholium, additional markings on text lines.
+---
+* VB 20r, UA 19r
+* text has the same lines: 2.32-51
+* VB has extra red mark on 2.50, line of newer scholium at bottom of page.
