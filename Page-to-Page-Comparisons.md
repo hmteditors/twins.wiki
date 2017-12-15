@@ -17,3 +17,7 @@
 * VB 20v, UA 19v
 * text has the same lines: 2.52-71
 * VB has red marks on first and fourth lines, extra newer scholia
+---
+* VB 21r, UA 20r
+* Text has the same lines: 2.72-91
+* scholia are the same except VB on k scholia the ι is in the ο.
