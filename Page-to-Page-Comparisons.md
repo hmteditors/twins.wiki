@@ -16,4 +16,4 @@
 ---
 * VB 20v, UA 19v
 * text has the same lines: 2.52-71
-* VB has extra newer scholia
+* VB has red marks on first and fourth lines, extra newer scholia
