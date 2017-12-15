@@ -13,3 +13,7 @@
 * VB 20r, UA 19r
 * text has the same lines: 2.32-51
 * VB has extra red mark on 2.50, line of newer scholium at bottom of page.
+---
+* VB 20v, UA 19v
+* text has the same lines: 2.52-71
+* VB has extra newer scholia
