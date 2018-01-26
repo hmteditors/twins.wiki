@@ -25,3 +25,5 @@
 * VB 21v, UA 20v
 * text has the same lines: 2.92-111
 * VB has no newer scholia
+---
+VB 22r, UA 21r
