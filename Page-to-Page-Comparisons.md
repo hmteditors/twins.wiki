@@ -27,4 +27,6 @@
 * VB has no newer scholia
 ---
 - VB 22r, UA 21r
-- 
+- text has the same lines: 2.112-131
+- VB's scholia ΛΒ corresponds to UA's ΛΑ
+- VB's ΛΑ scholium isn't found in UA , but it's an original scholium.
