@@ -46,4 +46,4 @@
 ---
 - VB 24r, UA 23r
 - text has the same lines: 2.193-213
-- 
+- scholia are the same, VB has some new ones
