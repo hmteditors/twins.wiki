@@ -30,3 +30,20 @@
 - text has the same lines: 2.112-131
 - VB's scholia ΛΒ corresponds to UA's ΛΑ
 - VB's ΛΑ scholium isn't found in UA , but it's an original scholium.
+---
+- VB 22v, UA 21v
+- text has the same lines: 2.132-151
+- scholia are the same, VB has some new ones
+---
+- VB 23r, UA 22r
+- text has the same lines: 2.152-172
+- scholia are the same, VB has some new ones, VB and UA use both lunate 'c' and 'σ'
+- [in general VB combines ο and υ as γ]
+---
+- VB 23v, UA 22v
+- text has the same lines: 2.173-192
+- scholia are the same, VB has some new ones
+---
+- VB 24r, UA 23r
+- text has the same lines: 2.193-213
+- 
