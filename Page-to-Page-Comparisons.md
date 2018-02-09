@@ -47,3 +47,23 @@
 - VB 24r, UA 23r
 - text has the same lines: 2.193-213
 - scholia are the same, VB has some new ones
+---
+- VB 24v, UA 23v
+- text has the same lines: 2.214-233
+- scholia are the same, VB has some new ones
+---
+- VB 25r, UA 24r
+- text has the same lines: 2.234-253
+- scholia are the same, VB has some new ones
+---
+- VB 25v, UA 24v
+- text has the same lines: 2.254-273
+- scholia are the same, VB has some new ones
+---
+- VB 26r, UA 25r
+- text has the same lines: 2.274-293
+- VB scholium Is is divided into two parts by a fishtail
+- the rest of the scholia are the same, VB has some new ones
+---
+- VB 26v, UA 26v
+- 
