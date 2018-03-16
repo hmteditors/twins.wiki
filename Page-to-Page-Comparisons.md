@@ -65,5 +65,6 @@
 - VB scholium Is is divided into two parts by a fishtail
 - the rest of the scholia are the same, VB has some new ones
 ---
-- VB 26v, UA 26v
-- 
+- VB 26v, UA 25v
+- text has the same lines: 2.294-315
+- scholia are the same, VB has some new ones
