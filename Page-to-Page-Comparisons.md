@@ -68,3 +68,6 @@
 - VB 26v, UA 25v
 - text has the same lines: 2.294-315
 - scholia are the same, VB has some new ones
+---
+- VB 27r, UA 26r
+- text has
