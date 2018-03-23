@@ -6,4 +6,12 @@ Four Questions We Want to Answer:
 
 
 
-Line numbers, are the lines the same on the pages?
+### Line numbers, are the lines the same on the pages?
+urn:cite2:hmt.e3.v1:18v-19r = Upsilon
+urn:cite2:hmt.msB.v1:18v-19r = Venetus B
+BIl.vers
+BIl.rect
+E3Il.vers
+E3Il.rect
+
+Table with multiple columns-- e.g. Upsilon bifolio|Venetus B bifolio|external # order VB? (answer Y/N)| external # order Ups? (answer Y/N)| Texts # number? VB (answer Y/N)|Texts # number? Ups (answer Y/N)| Line numbers the same? (answer Y/N)| Line numbers on page VB | Line numbers on page Ups|
