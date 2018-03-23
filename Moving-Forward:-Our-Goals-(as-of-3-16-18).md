@@ -7,7 +7,7 @@ Four Questions We Want to Answer:
 
 
 ### Line numbers, are the lines the same on the pages?
-urn:cite2:hmt.e3.v1:18v-19r = Upsilon 
+urn:cite2:hmt.e3.v1:18v-19r = Upsilon   
 urn:cite2:hmt.msB.v1:18v-19r = Venetus B  
 BIl.vers  
 BIl.rect  
